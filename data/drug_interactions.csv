@@ -1,0 +1,16 @@
+drug_a,drug_b,severity,description
+Warfarin,Aspirin,Major,Increased risk of bleeding when combined; both affect blood clotting through different mechanisms.
+Warfarin,Ibuprofen,Major,NSAIDs like ibuprofen increase bleeding risk and may reduce the effectiveness of warfarin's monitoring.
+Simvastatin,Clarithromycin,Major,Clarithromycin inhibits the enzyme that breaks down simvastatin, raising the risk of muscle toxicity (rhabdomyolysis).
+Metformin,Contrast Dye,Major,Risk of lactic acidosis increases when iodinated contrast dye is used with metformin; often paused before imaging.
+Lisinopril,Potassium Supplements,Moderate,Combined use can lead to dangerously high potassium levels (hyperkalemia).
+Sertraline,Tramadol,Major,Both increase serotonin activity; combination raises risk of serotonin syndrome.
+Digoxin,Amiodarone,Major,Amiodarone increases digoxin blood levels, raising risk of digoxin toxicity.
+Omeprazole,Clopidogrel,Moderate,Omeprazole may reduce the antiplatelet effectiveness of clopidogrel by inhibiting its activation.
+Levothyroxine,Calcium Carbonate,Moderate,Calcium can bind levothyroxine in the gut and reduce its absorption; doses should be spaced apart.
+Metronidazole,Alcohol,Major,Can cause a severe reaction (flushing, nausea, rapid heartbeat) similar to disulfiram.
+Fluoxetine,Tramadol,Major,Both increase serotonin activity; combination raises risk of serotonin syndrome.
+Atorvastatin,Grapefruit Juice,Moderate,Grapefruit juice inhibits metabolism of atorvastatin, increasing blood levels and side-effect risk.
+Aspirin,Ibuprofen,Moderate,Ibuprofen may reduce the cardioprotective antiplatelet effect of low-dose aspirin if taken together regularly.
+Ciprofloxacin,Calcium Carbonate,Moderate,Calcium can bind ciprofloxacin and reduce its absorption; doses should be spaced apart.
+Losartan,Potassium Supplements,Moderate,Combined use can lead to elevated potassium levels (hyperkalemia).
